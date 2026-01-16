@@ -9,6 +9,14 @@ body{
     background-color: #F6F5FA;
 }
 
+.main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:25px;
+    margin-top: 80px;
+}
 
 .nav{
     height: 70px;
@@ -78,4 +86,71 @@ body{
     font-size: 14px;
     color: #121224;
     cursor: pointer;
+}
+
+.search-bar{
+    height: 60px;
+    width: 60%;
+    border-radius: 30px;
+    background-color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color: rgba(0, 0, 0, 0.065);
+
+}
+
+.search-bar .second-box{
+    border: none;
+    height: 40px;
+    border-radius: 20px;
+    font-size: 15px;
+    width: 150px;
+
+
+}
+
+.first-box{
+    border: none;
+    height: 40px;
+    border-radius: 20px;
+    font-size: 15px;
+    width: 220px;
+    
+}
+
+.search-bar input{
+    display: flex;
+    align-items: center;
+}
+
+.search-bar i{
+    font-size: 20px;
+    color: white;
+    margin-left: 15px;
+}
+
+.search-bar i{
+    color: rgba(0, 0, 0, 0.527);
+}
+
+.btn{
+    border: none;
+    height: 30px;
+    border-radius: 20px;
+    font-size: 15px;
+    width: 80px;
+    margin-right: 15px;
+    background-color: #457EFF;
+    color: white;
+
+}
+
+.advert-img{
+    height: 150px;
+    width: 60%;
+    background-color: wheat;
+    border: 10px;
+    border-radius: 15px;
+    margin-top: 50px;
 }
