@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: #F6F5FA;
+}
+
+/* NAVBAR */
+.nav{
+    height: 70px;
+    width: 100%;
+    background-color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 80px;
+    border-bottom: 1px solid #eaeaea;
+}
+
+/* LEFT */
+.left{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.left img{
+    height: 38px;
+}
+
+.menu{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.menu li{
+    font-size: 15px;
+    font-weight: 600;
+    color: #121224;
+    cursor: pointer;
+}
+
+/* RIGHT */
+.right{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.login{
+    padding: 8px 18px;
+    border: 1.5px solid #457EFF;
+    background-color: white;
+    color: #457EFF;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.register{
+    padding: 8px 18px;
+    border: none;
+    background-color: #F05537;
+    color: white;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.employer{
+    font-size: 14px;
+    color: #121224;
+    cursor: pointer;
+}
