@@ -97,7 +97,6 @@ body{
     align-items: center;
     justify-content: space-around;
     color: rgba(0, 0, 0, 0.065);
-
 }
 
 .search-bar .second-box{
@@ -106,7 +105,7 @@ body{
     border-radius: 20px;
     font-size: 15px;
     width: 150px;
-
+    outline:none;
 
 }
 
@@ -116,7 +115,7 @@ body{
     border-radius: 20px;
     font-size: 15px;
     width: 220px;
-    
+    outline:none;
 }
 
 .search-bar input{
