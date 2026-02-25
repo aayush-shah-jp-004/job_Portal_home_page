@@ -5,17 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Naukri Navbar</title>
     <link rel="stylesheet" href="style.css">
-    <link
-    href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css"
-    rel="stylesheet"
-/>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css" rel="stylesheet"/>
 </head>
 <body>
 
+    <!-- NAVBAR -->
     <nav class="nav">
         <div class="left">
             <img src="https://i.pinimg.com/736x/77/96/01/779601ee3c56339680780c4e92b9727e.jpg" alt="logo">
-
             <ul class="menu">
                 <li>Jobs</li>
                 <li>Post</li>
@@ -24,7 +21,6 @@
             </ul>
         </div>
 
-  
         <div class="right">
             <button class="login">Login</button>
             <button class="register">Register</button>
@@ -32,248 +28,254 @@
         </div>
     </nav>
 
-    <div class="main">
-        <h1>Find your dream Job now</h1>
-        <h3>5 lakh+ job for you to explore</h3>
+    <!-- PAGE WRAPPER -->
+    <div class="page-container">
 
-        <div class="search-bar">
+        <!-- HOME PAGE -->
+        <div class="main" id="homePage">
 
-            <i class="ri-search-line"></i>
+            <h1>Find your dream Job now</h1>
+            <h3>5 lakh+ job for you to explore</h3>
 
-            <input class="first-box" type="text" placeholder="Enter / Skills / Designation">
-            <h1>|</h1>
-            <input class="second-box" type="text" placeholder="Select Experience">
-            <h1>|</h1>
-            <input class="second-box" type="text" placeholder="Enter Location">
+            <div class="search-bar">
+                <i class="ri-search-line"></i>
+                <input class="first-box" type="text" placeholder="Enter / Skills / Designation">
+                <h1>|</h1>
+                <input class="second-box" type="text" placeholder="Select Experience">
+                <h1>|</h1>
+                <input class="second-box" type="text" placeholder="Enter Location">
+                <button class="btn">Search</button>
+            </div>
 
-            <button class="btn">Search</button>
+            <div class="advert-img">
+                <img src="rename.png" alt="">
+            </div>
 
+            <!-- CARDS -->
+            <div class="main2">
+                <div class="card-container">
+
+    <!-- Card 1 -->
+    <div class="card">
+        <div class="image">
+            <div class="logo">
+                <img src="https://i.pinimg.com/1200x/45/20/dd/4520ddfc56208707045c56232e946f7f.jpg">
+            </div>
+            <button class="save">
+                <span>Save</span>
+                <i class="ri-bookmark-line"></i>
+            </button>
         </div>
-
-        <div class="advert-img">
-            <img src="rename.png" alt="">
+        <h3 class="company-name">Google <span>5 days ago</span></h3>
+        <h1>Software Engineer</h1>
+        <div class="btns">
+            <button>Full time</button>
+            <button>Junior level</button>
         </div>
-
-        
-        <div class="main2">
-
-                    <div class="card-container">
-                <div class="card">
-
-                        <div class="image">
-                            <div class="logo"><img src="https://i.pinimg.com/1200x/45/20/dd/4520ddfc56208707045c56232e946f7f.jpg" alt=""></div>
-
-                            <button class="save">
-                                <span>Save</span>
-                                <i class="ri-bookmark-line"></i>
-                            </button>
-
-                        </div>
-                        <h3>Google <span>5 days ago</span></h3>
-                        <h1>Software Engineer</h1>
-                        
-                        <div class="btns">
-                            <button>Full time</button>
-                            <button>Junior level</button>
-                        </div>
-
-
-
-                        <div class="bottom">
-                            <div class="btm">
-                                <h1>$145 </h1>
-                                <span>Mumbai,Location</span>
-                            </div>
-                            <div class="aply">
-                                <button >Apply</button>
-                            </div>
-                        </div>
-
-                    </div>
-
-                    <div class="card">
-
-                        <div class="image">
-                            <div class="logo"><img src="https://i.pinimg.com/1200x/0a/db/09/0adb09b6580d9c13a6fd4af026649940.jpg" alt=""></div>
-
-                            <button class="save">
-                                <span>Save</span>
-                                <i class="ri-bookmark-line"></i>
-                            </button>
-
-                        </div>
-                        <h3>Meta <span>3 weeks ago</span></h3>
-                        <h1>System Design</h1>
-                        
-                        <div class="btns">
-                            <button>Part time</button>
-                            <button>Senior level</button>
-                        </div>
-
-                        <div class="bottom">
-                            <div class="btm">
-                                <h1>$120 </h1>
-                                <span>Bengluru,Location</span>
-                            </div>
-                            <div class="aply">
-                                <button >Apply</button>
-                            </div>
-                        </div>
-
-                    </div>
-
-                    <div class="card">
-
-                        <div class="image">
-                            <div class="logo"><img src="https://i.pinimg.com/1200x/b3/3f/0d/b33f0d10bab5c0d68a006844f7eda264.jpg" alt=""></div>
-
-                            <button class="save">
-                                <span>Save</span>
-                                <i class="ri-bookmark-line"></i>
-                            </button>
-
-                        </div>
-                        <h3>OpenAI <span>5 days ago</span></h3>
-                        <h1>Backend Engineer</h1>
-                        
-                        <div class="btns">
-                            <button>Part time</button>
-                            <button>Medium level</button>
-                        </div>
-
-                        <div class="bottom">
-                            <div class="btm">
-                                <h1>$180 </h1>
-                                <span>Taiwan,Location</span>
-                            </div>
-                            <div class="aply">
-                                <button >Apply</button>
-                            </div>
-                        </div>
-
-                    </div>
-
-                    <div class="card">
-
-                        <div class="image">
-                            <div class="logo"><img src="https://i.pinimg.com/736x/3a/35/8d/3a358df023050199d97d4ee04ca27f00.jpg" alt=""></div>
-
-                            <button class="save">
-                                <span>Save</span>
-                                <i class="ri-bookmark-line"></i>
-                            </button>
-
-                        </div>
-                        <h3>Facebook <span>5 days ago</span></h3>
-                        <h1>Web Developer</h1>
-                        
-                        <div class="btns">
-                            <button>Remote </button>
-                            <button>Freshers</button>
-                        </div>
-
-                        <div class="bottom">
-                            <div class="btm">
-                                <h1>$90 </h1>
-                                <span>Delhi,Location</span>
-                            </div>
-                            <div class="aply">
-                                <button >Apply</button>
-                            </div>
-                        </div>
-
-                    </div>
-
-
-                    <div class="card">
-
-                        <div class="image">
-                            <div class="logo"><img src="https://i.pinimg.com/736x/19/42/d5/1942d5deb0f788e6228054cd92767ff6.jpg" alt=""></div>
-
-                            <button class="save">
-                                <span>Save</span>
-                                <i class="ri-bookmark-line"></i>
-                            </button>
-
-                        </div>
-                        <h3>Instagram <span>5 days ago</span></h3>
-                        <h1>Backend Manager</h1>
-                        
-                        <div class="btns">
-                            <button>Full time</button>
-                            <button>Senior level</button>
-                        </div>
-
-                        <div class="bottom">
-                            <div class="btm">
-                                <h1>$220 </h1>
-                                <span>California,Location</span>
-                            </div>
-                            <div class="aply">
-                                <button >Apply</button>
-                            </div>
-                        </div>
-
-                    </div>
-                    </div>
-                    
-                    <div class="needs">
-
-                        <h1>We Needs You ! Lets Create Future Together.</h1>
-                    </div>
-
-                </div>
-
-                <div class="red-footer">
-                    <div class="footer-col">
-                        <h4>About Us</h4>
-                        <p>
-                        We connect talented professionals with top companies worldwide. <br/>
-                        Our platform helps job seekers discover opportunities that match <br/>
-                        their skills, experience, and career goals.
-                        <br>
-                        Whether you are a fresher taking your first step into the professional<br/>
-                        world or an experienced professional seeking career growth, we offer<br/>
-                        curated job opportunities that match your skills, interests, and<br/>
-                        aspirations. From technology and design to management and remote roles,<br/>
-                        our platform supports diverse career paths.
-                        </p>
-                    </div>
-
-                    <div class="footer-col">
-                        <h4>Quick Links</h4>
-                            <ul>
-                             <li><a href="#">Jobs</a></li>
-                            <li><a href="#">Companies</a></li>
-                            <li><a href="#">Services</a></li>
-                            <li><a href="#">Post a Job</a></li>
-                            </ul>
-                    </div>
-
-                    <div class="footer-col">
-                        <h4>Legal</h4>
-                        <ul>
-                        <li><a href="#">Privacy Policy</a></li>
-                        <li><a href="#">Terms & Conditions</a></li>
-                        <li><a href="#">Cookie Policy</a></li>
-                        </ul>
-                    </div>
-
-                    <div class="footer-col">
-                        <h4>Contact</h4>
-                        <p>Email: support@jobportal.com</p>
-                        <p>Phone: +91 98765 43210</p>
-                        <p>Location: Mumbai, India</p>
-
-                        <div class="social">
-                            <a href="#"><i class="ri-linkedin-fill"></i></a>
-                            <a href="#"><i class="ri-github-fill"></i></a>
-                            <a href="#"><i class="ri-instagram-line"></i></a>
-                        </div>
-                    </div>
-
-                </div>
+        <div class="bottom">
+            <div class="btm">
+                <h1>$145</h1>
+                <span>Mumbai, Location</span>
+            </div>
+            <div class="aply">
+                <button>Apply</button>
+            </div>
+        </div>
     </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+        <div class="image">
+            <div class="logo">
+                <img src="https://i.pinimg.com/1200x/0a/db/09/0adb09b6580d9c13a6fd4af026649940.jpg">
+            </div>
+            <button class="save">
+                <span>Save</span>
+                <i class="ri-bookmark-line"></i>
+            </button>
+        </div>
+        <h3 class="company-name">Meta <span>3 weeks ago</span></h3>
+        <h1>System Design</h1>
+        <div class="btns">
+            <button>Part time</button>
+            <button>Senior level</button>
+        </div>
+        <div class="bottom">
+            <div class="btm">
+                <h1>$120</h1>
+                <span>Bengluru, Location</span>
+            </div>
+            <div class="aply">
+                <button>Apply</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+        <div class="image">
+            <div class="logo">
+                <img src="https://i.pinimg.com/1200x/b3/3f/0d/b33f0d10bab5c0d68a006844f7eda264.jpg">
+            </div>
+            <button class="save">
+                <span>Save</span>
+                <i class="ri-bookmark-line"></i>
+            </button>
+        </div>
+        <h3 class="company-name">OpenAI <span>5 days ago</span></h3>
+        <h1>Backend Engineer</h1>
+        <div class="btns">
+            <button>Part time</button>
+            <button>Medium level</button>
+        </div>
+        <div class="bottom">
+            <div class="btm">
+                <h1>$180</h1>
+                <span>Taiwan, Location</span>
+            </div>
+            <div class="aply">
+                <button>Apply</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="card">
+        <div class="image">
+            <div class="logo">
+                <img src="https://i.pinimg.com/736x/3a/35/8d/3a358df023050199d97d4ee04ca27f00.jpg">
+            </div>
+            <button class="save">
+                <span>Save</span>
+                <i class="ri-bookmark-line"></i>
+            </button>
+        </div>
+        <h3 class="company-name">Facebook <span>5 days ago</span></h3>
+        <h1>Web Developer</h1>
+        <div class="btns">
+            <button>Remote</button>
+            <button>Freshers</button>
+        </div>
+        <div class="bottom">
+            <div class="btm">
+                <h1>$90</h1>
+                <span>Delhi, Location</span>
+            </div>
+            <div class="aply">
+                <button>Apply</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="card">
+        <div class="image">
+            <div class="logo">
+                <img src="https://i.pinimg.com/736x/19/42/d5/1942d5deb0f788e6228054cd92767ff6.jpg">
+            </div>
+            <button class="save">
+                <span>Save</span>
+                <i class="ri-bookmark-line"></i>
+            </button>
+        </div>
+        <h3 class="company-name">Instagram <span>5 days ago</span></h3>
+        <h1>Backend Manager</h1>
+        <div class="btns">
+            <button>Full time</button>
+            <button>Senior level</button>
+        </div>
+        <div class="bottom">
+            <div class="btm">
+                <h1>$220</h1>
+                <span>California, Location</span>
+            </div>
+            <div class="aply">
+                <button>Apply</button>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+
+                    <!-- Keep your other cards here -->
+
+                </div>
+
+                <div class="needs">
+                    <h1>We Needs You ! Lets Create Future Together.</h1>
+                </div>
+            </div>
+        </div>
+
+        <!-- APPLY PAGE -->
+        <div class="apply-page" id="applyPage" style="display: none;">
+            <h1>Apply for Job</h1>
+
+            <form id="jobForm">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email" required>
+                <input type="file" required>
+                <textarea placeholder="Cover Letter"></textarea>
+                <button type="submit">Submit</button>
+            </form>
+
+            <button id="goBack">Go Back</button>
+        </div>
+
+    </div> <!-- END PAGE WRAPPER -->
+
+    <!-- FOOTER (UNCHANGED ORIGINAL FULL FOOTER) -->
+    <div class="red-footer">
+        <div class="footer-col">
+            <h4>About Us</h4>
+            <p>
+            We connect talented professionals with top companies worldwide. <br/>
+            Our platform helps job seekers discover opportunities that match <br/>
+            their skills, experience, and career goals.
+            <br>
+            Whether you are a fresher taking your first step into the professional<br/>
+            world or an experienced professional seeking career growth, we offer<br/>
+            curated job opportunities that match your skills, interests, and<br/>
+            aspirations. From technology and design to management and remote roles,<br/>
+            our platform supports diverse career paths.
+            </p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#">Jobs</a></li>
+                <li><a href="#">Companies</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Post a Job</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Legal</h4>
+            <ul>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+                <li><a href="#">Cookie Policy</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Contact</h4>
+            <p>Email: support@jobportal.com</p>
+            <p>Phone: +91 98765 43210</p>
+            <p>Location: Mumbai, India</p>
+
+            <div class="social">
+                <a href="#"><i class="ri-linkedin-fill"></i></a>
+                <a href="#"><i class="ri-github-fill"></i></a>
+                <a href="#"><i class="ri-instagram-line"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
 
 </body>
 </html>

@@ -310,3 +310,33 @@ body{
 .footer-col h4{
     margin-bottom: 10px;
 }
+
+.apply-page{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-top: 80px;
+}
+
+.apply-page form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 350px;
+}
+
+.apply-page input, .apply-page textarea{
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.apply-page button{
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    background: black;
+    color: white;
+    cursor: pointer;
+}
